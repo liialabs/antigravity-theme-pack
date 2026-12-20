@@ -1,0 +1,57 @@
+{
+  "id": "rio-de-janeiro-beach-dark",
+  "label": "Rio de Janeiro Beach",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0b161e",
+    "foreground": "#edf4f2",
+    "primary": "#2dd4bf",
+    "primaryForeground": "#041c1a",
+    "codeForeground": "#ff8a70",
+    "sidebar": "#071017",
+    "card": "#11212cf0",
+    "homeGlow": "#ffb84d33",
+    "border": "#2dd4bf2e",
+    "cardBorder": "#ffb84d33",
+    "link": "#5eead4",
+    "success": "#4ade80",
+    "warning": "#fbbf24",
+    "error": "#fb7185",
+    "sidebarStrong": "#050b10",
+    "cardStrong": "#0e1c26",
+    "borderStrong": "#2dd4bf5c",
+    "cardBorderStrong": "#ffb84d66"
+  },
+  "syntax": {
+    "comment": "#7294a3",
+    "punctuation": "#7dd3c8",
+    "property": "#5eead4",
+    "deleted": "#fb7185",
+    "inserted": "#4ade80",
+    "tag": "#ff8a70",
+    "constant": "#fbbf24",
+    "number": "#fbbf24",
+    "string": "#86efac",
+    "attrName": "#fcd34d",
+    "builtin": "#38bdf8",
+    "operator": "#7dd3c8",
+    "variable": "#edf4f2",
+    "attrValue": "#86efac",
+    "keyword": "#ff8a70",
+    "function": "#5eead4",
+    "className": "#fcd34d",
+    "regex": "#f472b6"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/rio-de-janeiro-beach-scenes.webp",
+      "rendering": "auto",
+      "opacity": 0.95
+    },
+    "chat": {
+      "src": "assets/rio-de-janeiro-beach-scenes.webp",
+      "rendering": "auto",
+      "opacity": 0.26
+    }
+  }
+}

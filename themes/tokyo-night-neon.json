@@ -1,0 +1,57 @@
+{
+  "id": "tokyo-night-neon",
+  "label": "Tokyo Night Neon",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0d101c",
+    "foreground": "#e2e8ff",
+    "primary": "#00e5ff",
+    "primaryForeground": "#071018",
+    "codeForeground": "#ff5ca8",
+    "sidebar": "#090c16",
+    "card": "#14192bf0",
+    "homeGlow": "#ff2e9738",
+    "border": "#2ac3de2e",
+    "cardBorder": "#bb9af738",
+    "link": "#4de8ff",
+    "success": "#3ef3b8",
+    "warning": "#ffbe55",
+    "error": "#ff5577",
+    "sidebarStrong": "#060810",
+    "cardStrong": "#111626",
+    "borderStrong": "#2ac3de5c",
+    "cardBorderStrong": "#bb9af766"
+  },
+  "syntax": {
+    "comment": "#7482b5",
+    "punctuation": "#89ddff",
+    "property": "#73daca",
+    "deleted": "#ff5577",
+    "inserted": "#3ef3b8",
+    "tag": "#ff5ca8",
+    "constant": "#ff9e64",
+    "number": "#ff9e64",
+    "string": "#5ef2c0",
+    "attrName": "#bb9af7",
+    "builtin": "#2ac3de",
+    "operator": "#89ddff",
+    "variable": "#e2e8ff",
+    "attrValue": "#5ef2c0",
+    "keyword": "#c792ff",
+    "function": "#52c8ff",
+    "className": "#ffbe55",
+    "regex": "#ff6ac1"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/tokyo-night-neon-scenes.webp",
+      "rendering": "auto",
+      "opacity": 0.95
+    },
+    "chat": {
+      "src": "assets/tokyo-night-neon-scenes.webp",
+      "rendering": "auto",
+      "opacity": 0.28
+    }
+  }
+}
