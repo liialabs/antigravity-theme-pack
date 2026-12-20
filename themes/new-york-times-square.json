@@ -1,0 +1,57 @@
+{
+  "id": "new-york-times-square",
+  "label": "New York Times Square",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0c0d14",
+    "foreground": "#edf0f7",
+    "primary": "#ffd166",
+    "primaryForeground": "#141006",
+    "codeForeground": "#ff5c8a",
+    "sidebar": "#08090f",
+    "card": "#151724f0",
+    "homeGlow": "#ff4d7d33",
+    "border": "#ffd1662b",
+    "cardBorder": "#38d9ff2e",
+    "link": "#5ce1ff",
+    "success": "#4ade80",
+    "warning": "#ffd166",
+    "error": "#ff5c7c",
+    "sidebarStrong": "#05060a",
+    "cardStrong": "#11131e",
+    "borderStrong": "#ffd1665c",
+    "cardBorderStrong": "#38d9ff5c"
+  },
+  "syntax": {
+    "comment": "#7c849e",
+    "punctuation": "#a5b4cf",
+    "property": "#5ce1ff",
+    "deleted": "#ff5c7c",
+    "inserted": "#4ade80",
+    "tag": "#ff5c8a",
+    "constant": "#ffd166",
+    "number": "#ffd166",
+    "string": "#7ce8a8",
+    "attrName": "#c4a7ff",
+    "builtin": "#38d9ff",
+    "operator": "#a5b4cf",
+    "variable": "#edf0f7",
+    "attrValue": "#7ce8a8",
+    "keyword": "#ff6b9d",
+    "function": "#5ce1ff",
+    "className": "#ffd166",
+    "regex": "#f59e0b"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/new-york-times-square-scenes.webp",
+      "rendering": "auto",
+      "opacity": 0.95
+    },
+    "chat": {
+      "src": "assets/new-york-times-square-scenes.webp",
+      "rendering": "auto",
+      "opacity": 0.28
+    }
+  }
+}

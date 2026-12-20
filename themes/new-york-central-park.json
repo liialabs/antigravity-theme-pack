@@ -1,0 +1,57 @@
+{
+  "id": "new-york-central-park",
+  "label": "New York Central Park",
+  "mode": "light",
+  "seeds": {
+    "background": "#f6f8f4",
+    "foreground": "#16261d",
+    "primary": "#1f6f4a",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#9c4a1a",
+    "sidebar": "#edf2ea",
+    "card": "#ffffffec",
+    "homeGlow": "#2d7a4f26",
+    "border": "#1f6f4a29",
+    "cardBorder": "#9c6b3029",
+    "link": "#1b6b58",
+    "success": "#15803d",
+    "warning": "#a16207",
+    "error": "#be123c",
+    "sidebarStrong": "#e2ebe0",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#1f6f4a59",
+    "cardBorderStrong": "#9c6b3059"
+  },
+  "syntax": {
+    "comment": "#566b5e",
+    "punctuation": "#466355",
+    "property": "#1b6b58",
+    "deleted": "#be123c",
+    "inserted": "#15803d",
+    "tag": "#9c4a1a",
+    "constant": "#a16207",
+    "number": "#a16207",
+    "string": "#166534",
+    "attrName": "#854d0e",
+    "builtin": "#0369a1",
+    "operator": "#466355",
+    "variable": "#16261d",
+    "attrValue": "#166534",
+    "keyword": "#9c4a1a",
+    "function": "#1f6f4a",
+    "className": "#7c2d12",
+    "regex": "#9d174d"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/new-york-central-park-scenes.webp",
+      "rendering": "auto",
+      "opacity": 0.9
+    },
+    "chat": {
+      "src": "assets/new-york-central-park-scenes.webp",
+      "rendering": "auto",
+      "opacity": 0.14
+    }
+  }
+}

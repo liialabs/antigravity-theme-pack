@@ -5,7 +5,7 @@
 <h1 align="center">Antigravity Theme Pack</h1>
 
 <p align="center">
-  Five atmospheric city themes (6 Dark &amp; Light presets) with animated crossfading wallpapers for <strong>Google Antigravity App</strong>.
+  Seven atmospheric city themes (8 Dark &amp; Light presets) with animated crossfading wallpapers for <strong>Google Antigravity App</strong>.
   <br />
   Maintained by <a href="https://liialabs.com"><strong>LiiaLabs</strong></a> · Authored by <strong>Tony Alves</strong>
 </p>
@@ -26,6 +26,8 @@ Each theme pairs a WCAG AA–calibrated UI palette and 18 custom Prism syntax to
 | <img src="previews/sao-paulo-rainy.png" width="280" alt="São Paulo Rainy preview" /> | **São Paulo Rainy**<br />`Dark` | Wet Asphalt Charcoal / Misty Sky Blue &amp; Sodium Amber | Home + Chat (animated WebP, 3 scenes) |
 | <img src="previews/paris-lumiere.png" width="280" alt="Paris Lumière preview" /> | **Paris Lumière**<br />`Dark` | Parisian Midnight Navy / Champagne Gold &amp; Soft Rose | Home + Chat (animated WebP, 3 scenes) |
 | <img src="previews/buenos-aires-dusk.png" width="280" alt="Buenos Aires Dusk preview" /> | **Buenos Aires Dusk**<br />`Dark` | Blue-Hour Cobalt / Cerulean &amp; Porteño Amber | Home + Chat (animated WebP, 2 scenes) |
+| <img src="previews/new-york-times-square.png" width="280" alt="New York Times Square preview" /> | **New York Times Square**<br />`Dark` | Midnight Obsidian / Taxi Amber, Electric Cyan &amp; Neon Rose | Home + Chat (animated WebP, 3 scenes) |
+| <img src="previews/new-york-central-park.png" width="280" alt="New York Central Park preview" /> | **New York Central Park**<br />`Light` | Sunlit Morning Mist / Emerald Foliage &amp; Warm Limestone | Home + Chat (animated WebP, 3 scenes) |
 
 All presets are packaged inside a single Antigravity plugin (supporting up to 32 selectable themes in `themes/`), so installing or pulling this repository gives you every theme at once.
 
@@ -68,9 +70,9 @@ git -C ~/.gemini/config/plugins/antigravity-theme-pack pull
 
 ## Design notes
 
-- Every wallpaper is an animated `1600×900` WebP (`< 4 MiB`) using smoothstep crossfade transitions across cohesive city scenes.
+- Every wallpaper is an animated WebP (`< 4 MiB`, up to `1600×900`) using smoothstep crossfade transitions across cohesive city scenes.
 - Home views render wallpapers at high opacity (`0.90–0.95`) through Antigravity's native vertical fade mask; Chat views use calibrated translucent opacity (`0.14–0.28`) so assistant prose, thinking blocks, and code fences remain effortless to read.
-- All 6 presets pass **WCAG AA** contrast checks across `background`, `card`, `primary`, `codeForeground`, `link`, status tokens, and `syntax.comment`, with `18/18` custom Prism syntax tokens per preset.
+- All 8 presets pass **WCAG AA** contrast checks across `background`, `card`, `primary`, `codeForeground`, `link`, status tokens, and `syntax.comment`, with `18/18` custom Prism syntax tokens per preset.
 - `Rio de Janeiro Beach` ships as a paired Dark + Light preset sharing a single `label`.
 
 ## Validate locally
