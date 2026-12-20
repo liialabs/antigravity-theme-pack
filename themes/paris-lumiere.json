@@ -1,0 +1,57 @@
+{
+  "id": "paris-lumiere",
+  "label": "Paris Lumière",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0e1019",
+    "foreground": "#f2ede4",
+    "primary": "#f2c97d",
+    "primaryForeground": "#141008",
+    "codeForeground": "#e89bb0",
+    "sidebar": "#0a0c14",
+    "card": "#171a28f0",
+    "homeGlow": "#f2c97d33",
+    "border": "#f2c97d29",
+    "cardBorder": "#e89bb02e",
+    "link": "#f5d79b",
+    "success": "#7ad4a8",
+    "warning": "#f2c97d",
+    "error": "#f0758c",
+    "sidebarStrong": "#07080e",
+    "cardStrong": "#131622",
+    "borderStrong": "#f2c97d59",
+    "cardBorderStrong": "#e89bb05c"
+  },
+  "syntax": {
+    "comment": "#7f87a3",
+    "punctuation": "#b8b3c7",
+    "property": "#8fd6cf",
+    "deleted": "#f0758c",
+    "inserted": "#7ad4a8",
+    "tag": "#e89bb0",
+    "constant": "#f2c97d",
+    "number": "#f2c97d",
+    "string": "#9be0b5",
+    "attrName": "#e5b8f4",
+    "builtin": "#8ec5fc",
+    "operator": "#c9c2d6",
+    "variable": "#f2ede4",
+    "attrValue": "#9be0b5",
+    "keyword": "#d8a6f0",
+    "function": "#8ec5fc",
+    "className": "#f5d79b",
+    "regex": "#f099b8"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/paris-lumiere-scenes.webp",
+      "rendering": "auto",
+      "opacity": 0.95
+    },
+    "chat": {
+      "src": "assets/paris-lumiere-scenes.webp",
+      "rendering": "auto",
+      "opacity": 0.28
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "buenos-aires-dusk",
+  "label": "Buenos Aires Dusk",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0b1324",
+    "foreground": "#e7eef8",
+    "primary": "#64b5f6",
+    "primaryForeground": "#07121f",
+    "codeForeground": "#f4a261",
+    "sidebar": "#070d1a",
+    "card": "#131e36f0",
+    "homeGlow": "#64b5f633",
+    "border": "#64b5f62e",
+    "cardBorder": "#f4a2612e",
+    "link": "#8ccbff",
+    "success": "#6edba8",
+    "warning": "#f4b961",
+    "error": "#f2798f",
+    "sidebarStrong": "#050912",
+    "cardStrong": "#10192e",
+    "borderStrong": "#64b5f65c",
+    "cardBorderStrong": "#f4a2615c"
+  },
+  "syntax": {
+    "comment": "#7488ad",
+    "punctuation": "#95aecf",
+    "property": "#7dd3dc",
+    "deleted": "#f2798f",
+    "inserted": "#6edba8",
+    "tag": "#f4978e",
+    "constant": "#f4a261",
+    "number": "#f4a261",
+    "string": "#8de0b8",
+    "attrName": "#c2a8f5",
+    "builtin": "#64b5f6",
+    "operator": "#95aecf",
+    "variable": "#e7eef8",
+    "attrValue": "#8de0b8",
+    "keyword": "#b9a3f8",
+    "function": "#64b5f6",
+    "className": "#f6c27a",
+    "regex": "#f08ca2"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/buenos-aires-dusk-scenes.webp",
+      "rendering": "auto",
+      "opacity": 0.95
+    },
+    "chat": {
+      "src": "assets/buenos-aires-dusk-scenes.webp",
+      "rendering": "auto",
+      "opacity": 0.28
+    }
+  }
+}
