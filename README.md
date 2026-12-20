@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="previews/logo.svg" width="80" height="80" alt="Antigravity Theme Pack logo" />
+  <img src="previews/logo.svg" width="80" height="80" alt="Liia Labs - Antigravity Cities Theme Pack logo" />
 </p>
 
-<h1 align="center">Antigravity Theme Pack</h1>
+<h1 align="center">Liia Labs - Antigravity Cities Theme Pack</h1>
 
 <p align="center">
   Ten atmospheric city themes (12 Dark &amp; Light presets) with animated crossfading wallpapers for <strong>Google Antigravity App</strong>.
@@ -69,7 +69,7 @@ git -C ~/.gemini/config/plugins/antigravity-theme-pack pull
 ## Activate a preset
 
 1. Open **Google Antigravity** (restart the app if it was already open and the new plugin is not listed yet).
-2. Open **Customizations / Plugins** → **antigravity-theme-pack** and click **Apply** on any theme card under **Themes**.
+2. Open **Customizations / Plugins** → **Liia Labs - Antigravity Cities Theme Pack** and click **Apply** on any theme card under **Themes**.
 3. Switch presets or return to `Default` anytime under **Settings > Appearance > Preset**.
 
 ## Design notes

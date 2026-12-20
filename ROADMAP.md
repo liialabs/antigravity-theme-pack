@@ -1,8 +1,8 @@
-# Roadmap — Antigravity Theme Pack
+# Roadmap — Liia Labs - Antigravity Cities Theme Pack
 
 > Maintained by **[LiiaLabs](https://liialabs.com)** · Authored by **Tony Alves**
 
-This roadmap tracks completed releases and planned city-atmosphere themes for **Antigravity Theme Pack** as it evolves toward the **32-preset** single-plugin capacity. Beyond expanding geographic coverage, upcoming milestones focus on balancing **Light** presets, **paired Dark + Light** editions, and diverse climates (fog, snow, aurora, desert, cherry blossoms, and golden hour).
+This roadmap tracks completed releases and planned city-atmosphere themes for **Liia Labs - Antigravity Cities Theme Pack** as it evolves toward the **32-preset** single-plugin capacity. Beyond expanding geographic coverage, upcoming milestones focus on balancing **Light** presets, **paired Dark + Light** editions, and diverse climates (fog, snow, aurora, desert, cherry blossoms, and golden hour).
 
 ---
 

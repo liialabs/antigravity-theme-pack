@@ -1,4 +1,12 @@
 {
   "name": "antigravity-theme-pack",
-  "description": "Curated Google Antigravity theme pack by Tony Alves (maintained by LiiaLabs) with WCAG AA palettes, custom syntax highlighting, and smooth crossfading animated WebP wallpapers."
+  "displayName": "Liia Labs - Antigravity Cities Theme Pack",
+  "description": "Curated Google Antigravity city theme pack by Tony Alves (maintained by LiiaLabs) with WCAG AA palettes, custom syntax highlighting, and smooth crossfading animated WebP wallpapers.",
+  "logo": "previews/logo.svg",
+  "author": {
+    "name": "Tony Alves",
+    "url": "https://liialabs.com"
+  },
+  "homepage": "https://liialabs.com",
+  "repository": "https://github.com/liialabs/antigravity-theme-pack"
 }
