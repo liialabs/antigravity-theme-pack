@@ -1,78 +1,83 @@
-# Antigravity Theme Pack
+<p align="center">
+  <img src="previews/logo.svg" width="80" height="80" alt="Antigravity Theme Pack logo" />
+</p>
 
-A curated collection of custom UI themes for **Google Antigravity**, featuring WCAG AA–calibrated color palettes, custom Prism syntax highlighting, and smooth crossfading animated WebP wallpapers for both the **Home** and **Chat** views.
+<h1 align="center">Antigravity Theme Pack</h1>
 
-> Maintained by **[LiiaLabs](https://liialabs.com)** · Authored by **Tony Alves**
+<p align="center">
+  Five atmospheric city themes (6 Dark &amp; Light presets) with animated crossfading wallpapers for <strong>Google Antigravity App</strong>.
+  <br />
+  Maintained by <a href="https://liialabs.com"><strong>LiiaLabs</strong></a> · Authored by <strong>Tony Alves</strong>
+</p>
 
----
+<p align="center">
+  <img src="previews/tokyo-night-neon.png" width="760" alt="Tokyo Night Neon preview in Google Antigravity" />
+</p>
 
-## Included Themes
+Each theme pairs a WCAG AA–calibrated UI palette and 18 custom Prism syntax tokens with a seamless looping animated WebP wallpaper that smoothly crossfades across iconic city scenes on both the **Home** and **Chat** surfaces.
 
-| Theme | Mode | Highlights | Animated Wallpaper Scenes |
+## Themes
+
+| Preview | Theme | Palette | Wallpaper surfaces |
 | :--- | :--- | :--- | :--- |
-| **Tokyo Night Neon** | Dark | Deep midnight indigo (`#0d101c`), electric cyan (`#00e5ff`), neon magenta (`#ff5ca8`), and violet accents. | Tokyo Tower skyline, Rainbow Bridge over Tokyo Bay, and rainy neon alley. |
-| **Rio de Janeiro Beach** | Dark & Light | Paired tropical twilight (`#0b161e`) and warm sand-ivory (`#faf7f0`) palettes with ocean turquoise, sunset gold, and coral accents. | Ipanema & Morro Dois Irmãos, Copacabana Bay & Sugarloaf Mountain, and Guanabara Bay & Corcovado. |
-| **São Paulo Rainy** | Dark | Wet asphalt charcoal (`#0e1116`), misty sky-blue (`#6ec6e6`), and warm sodium-amber streetlight reflections (`#f6b352`). | Ponte Estaiada in night fog, rainy Avenida Paulista, and São Paulo downtown skyline in drizzle. |
-| **Paris Lumière** | Dark | Velvet Parisian midnight navy (`#0e1019`), luminous champagne gold (`#f2c97d`), warm ivory text, and subtle rose-gold accents (`#e89bb0`). | Eiffel Tower & Pont Alexandre III on the Seine, Louvre Glass Pyramid at night, and Haussmann rooftops toward Montmartre. |
-| **Buenos Aires Dusk** | Dark | Deep blue-hour cobalt (`#0b1324`), cerulean twilight (`#64b5f6`), jacaranda violet, and warm porteño amber streetlights (`#f4a261`). | Obelisco on Avenida 9 de Julio and Puente de la Mujer in Puerto Madero at blue hour. |
+| <img src="previews/tokyo-night-neon.png" width="280" alt="Tokyo Night Neon preview" /> | **Tokyo Night Neon**<br />`Dark` | Midnight Indigo / Electric Cyan &amp; Neon Magenta | Home + Chat (animated WebP, 3 scenes) |
+| <img src="previews/rio-de-janeiro-beach-dark.png" width="280" alt="Rio de Janeiro Beach Dark preview" /> | **Rio de Janeiro Beach**<br />`Dark` | Deep Ocean Twilight / Turquoise &amp; Sunset Coral | Home + Chat (animated WebP, 3 scenes) |
+| <img src="previews/rio-de-janeiro-beach-light.png" width="280" alt="Rio de Janeiro Beach Light preview" /> | **Rio de Janeiro Beach**<br />`Light` | Warm Sand Ivory / Ocean Teal &amp; Coral | Home + Chat (animated WebP, 3 scenes) |
+| <img src="previews/sao-paulo-rainy.png" width="280" alt="São Paulo Rainy preview" /> | **São Paulo Rainy**<br />`Dark` | Wet Asphalt Charcoal / Misty Sky Blue &amp; Sodium Amber | Home + Chat (animated WebP, 3 scenes) |
+| <img src="previews/paris-lumiere.png" width="280" alt="Paris Lumière preview" /> | **Paris Lumière**<br />`Dark` | Parisian Midnight Navy / Champagne Gold &amp; Soft Rose | Home + Chat (animated WebP, 3 scenes) |
+| <img src="previews/buenos-aires-dusk.png" width="280" alt="Buenos Aires Dusk preview" /> | **Buenos Aires Dusk**<br />`Dark` | Blue-Hour Cobalt / Cerulean &amp; Porteño Amber | Home + Chat (animated WebP, 2 scenes) |
 
-All themes are bundled inside a single Antigravity plugin (supporting up to 32 selectable themes in `themes/`), so installing or updating the repository gives you every theme at once.
+All presets are packaged inside a single Antigravity plugin (supporting up to 32 selectable themes in `themes/`), so installing or pulling this repository gives you every theme at once.
 
----
+## Install
 
-## Installation
+Requires **Google Antigravity App** (desktop app).
 
-Clone this repository into your global Antigravity plugins directory:
+### Option 1: Clone directly into the global plugins folder
 
-### Linux / macOS
+**Linux / macOS:**
 ```bash
 git clone https://github.com/liialabs/antigravity-theme-pack.git ~/.gemini/config/plugins/antigravity-theme-pack
 ```
 
-### Windows (PowerShell)
+**Windows (PowerShell):**
 ```powershell
 git clone https://github.com/liialabs/antigravity-theme-pack.git "$env:USERPROFILE\.gemini\config\plugins\antigravity-theme-pack"
 ```
 
+### Option 2: Install with the `agy` CLI
+
+```bash
+git clone https://github.com/liialabs/antigravity-theme-pack.git
+agy plugin install ./antigravity-theme-pack
+```
+
 ### Updating
+
 Pull the latest themes and wallpaper updates anytime:
 
 ```bash
 git -C ~/.gemini/config/plugins/antigravity-theme-pack pull
 ```
 
----
+## Activate a preset
 
-## How to Activate
-
-1. Open **Google Antigravity** (if it was already running and the new plugin does not appear right away, restart the app).
+1. Open **Google Antigravity** (restart the app if it was already open and the new plugin is not listed yet).
 2. Open **Customizations / Plugins** → **antigravity-theme-pack** and click **Apply** on any theme card under **Themes**.
-3. You can switch between presets or revert to `Default` anytime via **Settings > Appearance > Preset**.
+3. Switch presets or return to `Default` anytime under **Settings > Appearance > Preset**.
 
----
+## Design notes
 
-## Repository Structure
+- Every wallpaper is an animated `1600×900` WebP (`< 4 MiB`) using smoothstep crossfade transitions across cohesive city scenes.
+- Home views render wallpapers at high opacity (`0.90–0.95`) through Antigravity's native vertical fade mask; Chat views use calibrated translucent opacity (`0.14–0.28`) so assistant prose, thinking blocks, and code fences remain effortless to read.
+- All 6 presets pass **WCAG AA** contrast checks across `background`, `card`, `primary`, `codeForeground`, `link`, status tokens, and `syntax.comment`, with `18/18` custom Prism syntax tokens per preset.
+- `Rio de Janeiro Beach` ships as a paired Dark + Light preset sharing a single `label`.
 
-```text
-antigravity-theme-pack/
-├── plugin.json                         # Plugin manifest
-├── README.md                           # Documentation
-├── themes/                             # Theme definitions (JSONC, <= 64 KiB each, up to 32)
-│   ├── buenos-aires-dusk.json
-│   ├── paris-lumiere.json
-│   ├── rio-de-janeiro-beach-dark.json
-│   ├── rio-de-janeiro-beach-light.json
-│   ├── sao-paulo-rainy.json
-│   └── tokyo-night-neon.json
-└── assets/                             # Animated crossfade WebP wallpapers (<= 4 MiB each)
-    ├── buenos-aires-dusk-scenes.webp
-    ├── paris-lumiere-scenes.webp
-    ├── rio-de-janeiro-beach-scenes.webp
-    ├── sao-paulo-rainy-scenes.webp
-    └── tokyo-night-neon-scenes.webp
+## Validate locally
+
+```bash
+agy plugin validate --strict ~/.gemini/config/plugins/antigravity-theme-pack
 ```
-
----
 
 ## Maintainer & Author
 
