@@ -1,15 +1,26 @@
-# antigravity-theme-pack
+# Antigravity Theme Pack
 
-Pacote de temas customizados para o **Google Antigravity**, empacotado como um único plugin (suporta até 32 temas selecionáveis em `themes/`).
+A curated collection of custom UI themes for **Google Antigravity**, featuring WCAG AA–calibrated color palettes, custom Prism syntax highlighting, and smooth crossfading animated WebP wallpapers for both the **Home** and **Chat** views.
 
-## Temas incluídos
+> Maintained by **[LiiaLabs](https://liialabs.com)** · Authored by **Tony Alves**
 
-| Tema | Modo | Descrição |
-| :--- | :--- | :--- |
-| **Tokyo Night Neon** | Dark | Fundo azul-meia-noite profundo com destaques em ciano elétrico, magenta e violeta, acompanhado de wallpaper animado com *crossfade* suave entre 3 cenas noturnas de Tóquio na Home e no Chat. |
-| **Rio de Janeiro Beach** | Dark & Light | Paleta tropical inspirada no entardecer e na orla do Rio (turquesa, dourado e coral), com wallpaper animado em *crossfade* suave entre Ipanema/Dois Irmãos, Copacabana/Pão de Açúcar e Baía de Guanabara/Corcovado. |
+---
 
-## Instalação
+## Included Themes
+
+| Theme | Mode | Highlights | Animated Wallpaper Scenes |
+| :--- | :--- | :--- | :--- |
+| **Tokyo Night Neon** | Dark | Deep midnight indigo (`#0d101c`), electric cyan (`#00e5ff`), neon magenta (`#ff5ca8`), and violet accents. | Tokyo Tower skyline, Rainbow Bridge over Tokyo Bay, and rainy neon alley. |
+| **Rio de Janeiro Beach** | Dark & Light | Paired tropical twilight (`#0b161e`) and warm sand-ivory (`#faf7f0`) palettes with ocean turquoise, sunset gold, and coral accents. | Ipanema & Morro Dois Irmãos, Copacabana Bay & Sugarloaf Mountain, and Guanabara Bay & Corcovado. |
+| **São Paulo Rainy** | Dark | Wet asphalt charcoal (`#0e1116`), misty sky-blue (`#6ec6e6`), and warm sodium-amber streetlight reflections (`#f6b352`). | Ponte Estaiada in night fog, rainy Avenida Paulista, and São Paulo downtown skyline in drizzle. |
+
+All themes are bundled inside a single Antigravity plugin (supporting up to 32 selectable themes in `themes/`), so installing or updating the repository gives you every theme at once.
+
+---
+
+## Installation
+
+Clone this repository into your global Antigravity plugins directory:
 
 ### Linux / macOS
 ```bash
@@ -21,12 +32,44 @@ git clone https://github.com/liialabs/antigravity-theme-pack.git ~/.gemini/confi
 git clone https://github.com/liialabs/antigravity-theme-pack.git "$env:USERPROFILE\.gemini\config\plugins\antigravity-theme-pack"
 ```
 
-### Atualização
+### Updating
+Pull the latest themes and wallpaper updates anytime:
+
 ```bash
 git -C ~/.gemini/config/plugins/antigravity-theme-pack pull
 ```
 
-## Como ativar
+---
 
-1. Abra o Antigravity (se já estava aberto e o plugin não aparecer imediatamente, reinicie o app).
-2. Vá em **Customizations / Plugins** → **antigravity-theme-pack** e clique em **Apply** no tema desejado — ou selecione diretamente em **Settings > Appearance > Preset**.
+## How to Activate
+
+1. Open **Google Antigravity** (if it was already running and the new plugin does not appear right away, restart the app).
+2. Open **Customizations / Plugins** → **antigravity-theme-pack** and click **Apply** on any theme card under **Themes**.
+3. You can switch between presets or revert to `Default` anytime via **Settings > Appearance > Preset**.
+
+---
+
+## Repository Structure
+
+```text
+antigravity-theme-pack/
+├── plugin.json                         # Plugin manifest
+├── README.md                           # Documentation
+├── themes/                             # Theme definitions (JSONC, <= 64 KiB each, up to 32)
+│   ├── rio-de-janeiro-beach-dark.json
+│   ├── rio-de-janeiro-beach-light.json
+│   ├── sao-paulo-rainy.json
+│   └── tokyo-night-neon.json
+└── assets/                             # Animated crossfade WebP wallpapers (<= 4 MiB each)
+    ├── rio-de-janeiro-beach-scenes.webp
+    ├── sao-paulo-rainy-scenes.webp
+    └── tokyo-night-neon-scenes.webp
+```
+
+---
+
+## Maintainer & Author
+
+- **Author:** Tony Alves
+- **Maintained by:** [LiiaLabs](https://liialabs.com)
+- **Repository:** [github.com/liialabs/antigravity-theme-pack](https://github.com/liialabs/antigravity-theme-pack)

@@ -1,0 +1,57 @@
+{
+  "id": "sao-paulo-rainy",
+  "label": "São Paulo Rainy",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0e1116",
+    "foreground": "#e4e9f0",
+    "primary": "#6ec6e6",
+    "primaryForeground": "#091318",
+    "codeForeground": "#f6b352",
+    "sidebar": "#0a0d12",
+    "card": "#161b24f0",
+    "homeGlow": "#f6b3522e",
+    "border": "#6ec6e62b",
+    "cardBorder": "#f6b3522e",
+    "link": "#8ad4f0",
+    "success": "#63d297",
+    "warning": "#f6b352",
+    "error": "#f26d7d",
+    "sidebarStrong": "#07090d",
+    "cardStrong": "#121720",
+    "borderStrong": "#6ec6e659",
+    "cardBorderStrong": "#f6b3525c"
+  },
+  "syntax": {
+    "comment": "#78859b",
+    "punctuation": "#94a7bd",
+    "property": "#7fd4d4",
+    "deleted": "#f26d7d",
+    "inserted": "#63d297",
+    "tag": "#f28b7d",
+    "constant": "#f6b352",
+    "number": "#f6b352",
+    "string": "#8fd9a8",
+    "attrName": "#e8c07d",
+    "builtin": "#6ec6e6",
+    "operator": "#94a7bd",
+    "variable": "#e4e9f0",
+    "attrValue": "#8fd9a8",
+    "keyword": "#b4a7f5",
+    "function": "#6ec6e6",
+    "className": "#f6c177",
+    "regex": "#e894b8"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/sao-paulo-rainy-scenes.webp",
+      "rendering": "auto",
+      "opacity": 0.95
+    },
+    "chat": {
+      "src": "assets/sao-paulo-rainy-scenes.webp",
+      "rendering": "auto",
+      "opacity": 0.28
+    }
+  }
+}
