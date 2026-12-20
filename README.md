@@ -82,6 +82,10 @@ git -C ~/.gemini/config/plugins/antigravity-theme-pack pull
 agy plugin validate --strict ~/.gemini/config/plugins/antigravity-theme-pack
 ```
 
+## Roadmap
+
+See [ROADMAP.md](ROADMAP.md) for the full list of completed themes and upcoming city presets (Europe, Asia, Snow & Aurora, Desert, and Americas) planned toward the 32-preset plugin cap.
+
 ## Maintainer & Author
 
 - **Author:** Tony Alves
