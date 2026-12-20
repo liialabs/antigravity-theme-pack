@@ -1,0 +1,57 @@
+{
+  "id": "los-angeles-sunset",
+  "label": "Los Angeles Sunset",
+  "mode": "dark",
+  "seeds": {
+    "background": "#120d1a",
+    "foreground": "#f4ecf7",
+    "primary": "#ff9e64",
+    "primaryForeground": "#1a0e06",
+    "codeForeground": "#ff6b9d",
+    "sidebar": "#0c0812",
+    "card": "#1b1428f0",
+    "homeGlow": "#ff5e8a38",
+    "border": "#ff9e642e",
+    "cardBorder": "#c084fc33",
+    "link": "#ffb885",
+    "success": "#6ee7b7",
+    "warning": "#fbbf24",
+    "error": "#fb7185",
+    "sidebarStrong": "#08050d",
+    "cardStrong": "#161021",
+    "borderStrong": "#ff9e645c",
+    "cardBorderStrong": "#c084fc5c"
+  },
+  "syntax": {
+    "comment": "#8c7da3",
+    "punctuation": "#c4b5d6",
+    "property": "#7dd3fc",
+    "deleted": "#fb7185",
+    "inserted": "#6ee7b7",
+    "tag": "#ff6b9d",
+    "constant": "#ff9e64",
+    "number": "#ff9e64",
+    "string": "#86efac",
+    "attrName": "#d8b4fe",
+    "builtin": "#67e8f9",
+    "operator": "#c4b5d6",
+    "variable": "#f4ecf7",
+    "attrValue": "#86efac",
+    "keyword": "#e879f9",
+    "function": "#7dd3fc",
+    "className": "#fcd34d",
+    "regex": "#f472b6"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/los-angeles-sunset-scenes.webp",
+      "rendering": "auto",
+      "opacity": 0.95
+    },
+    "chat": {
+      "src": "assets/los-angeles-sunset-scenes.webp",
+      "rendering": "auto",
+      "opacity": 0.28
+    }
+  }
+}
