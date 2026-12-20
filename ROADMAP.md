@@ -10,10 +10,10 @@ This roadmap tracks completed releases and planned city-atmosphere themes for **
 
 | Metric | Current | Target (Plugin Cap) |
 | :--- | :---: | :---: |
-| **Total Presets** | **9** | 32 |
-| **Dark Presets** | 7 | ~18–20 |
-| **Light Presets** | 2 | ~12–14 |
-| **Paired Dark + Light Themes** | 1 (`Rio de Janeiro Beach`) | 6+ |
+| **Total Presets** | **12** | 32 |
+| **Dark Presets** | 8 | ~18–20 |
+| **Light Presets** | 4 | ~12–14 |
+| **Paired Dark + Light Themes** | 2 (`Rio de Janeiro Beach`, `Kyoto Sakura`) | 6+ |
 
 ---
 
@@ -29,6 +29,8 @@ This roadmap tracks completed releases and planned city-atmosphere themes for **
 - [x] **New York Times Square** (`Dark`) — Midnight Obsidian / Taxi Amber, Electric Cyan & Neon Rose · *Rainy Times Square at midnight, misty Broadway canyon, neon-lit Manhattan intersection.*
 - [x] **New York Central Park** (`Light`) — Sunlit Morning Mist / Emerald Foliage & Warm Limestone · *Bow Bridge & The Lake, The Mall / Literary Walk, Bethesda Terrace & Fountain.*
 - [x] **Los Angeles Sunset** (`Dark`) — Twilight Plum Indigo / Sunset Tangerine & Rose Pink · *Griffith Observatory overlooking Downtown LA, Santa Monica Pier, palm-lined LA boulevard at sunset.*
+- [x] **Kyoto Sakura** (`Dark` + `Light` paired) — Cedar Temple Night & Soft Washi Paper / Sakura Blush, Vermilion & Moss Green · *Philosopher's Path with cherry blossoms, Gion lantern street, Yasaka Pagoda at spring twilight.*
+- [x] **Mexico City Reforma** (`Light`) — Warm Travertine / Jacaranda Purple & Botanical Jade · *Paseo de la Reforma blooming with jacarandas, Palacio de Bellas Artes, Parque México in La Condesa.*
 
 ---
 
@@ -51,10 +53,6 @@ This roadmap tracks completed releases and planned city-atmosphere themes for **
 
 ### Asia: Tradition, Neon & Futurism
 
-- [ ] **Kyoto Sakura** (`Light` + `Dark` paired)
-  - **Palette (Light):** Soft Washi Paper / Cherry Blossom Pink & Moss Green
-  - **Palette (Dark):** Cedar Temple Night / Paper Lantern Vermilion & Sakura Blush
-  - **Scenes (WebP):** Philosopher's Path lined with cherry blossoms, traditional Gion street with lanterns, and Fushimi Inari / Yasaka Pagoda.
 - [ ] **Seoul Han River** (`Dark`)
   - **Palette:** Midnight Gangnam Indigo / Pastel Mint & Neon Violet
   - **Scenes (WebP):** N Seoul Tower over the night skyline, illuminated Banpo Bridge on the Han River, and a modern Hongdae alley.
@@ -91,9 +89,6 @@ This roadmap tracks completed releases and planned city-atmosphere themes for **
 - [ ] **Salvador Pelourinho** (`Light` / `Dark`) *or* **Florianópolis Dawn** (`Light`)
   - **Palette (Salvador):** Warm Ochre / Colonial Turquoise & Terracotta Coral
   - **Scenes (WebP):** Colorful Pelourinho colonial hills, Farol da Barra at sunset, and Elevador Lacerda overlooking Baía de Todos-os-Santos.
-- [ ] **Mexico City Reforma** (`Light` or `Dark` — *Jacarandas*)
-  - **Palette (Light):** Warm Travertine / Jacaranda Purple & Botanical Jade
-  - **Scenes (WebP):** Paseo de la Reforma blooming with jacarandas, Palacio de Bellas Artes, and Parque México in Condesa.
 
 ---
 

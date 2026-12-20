@@ -5,7 +5,7 @@
 <h1 align="center">Antigravity Theme Pack</h1>
 
 <p align="center">
-  Eight atmospheric city themes (9 Dark &amp; Light presets) with animated crossfading wallpapers for <strong>Google Antigravity App</strong>.
+  Ten atmospheric city themes (12 Dark &amp; Light presets) with animated crossfading wallpapers for <strong>Google Antigravity App</strong>.
   <br />
   Maintained by <a href="https://liialabs.com"><strong>LiiaLabs</strong></a> · Authored by <strong>Tony Alves</strong>
 </p>
@@ -29,6 +29,9 @@ Each theme pairs a WCAG AA–calibrated UI palette and 18 custom Prism syntax to
 | <img src="previews/new-york-times-square.png" width="240" alt="New York Times Square preview" /> | **New York Times Square**<br />`Dark` | Midnight Obsidian / Taxi Amber, Electric Cyan &amp; Neon Rose | Rainy Times Square at midnight, misty Broadway canyon, and neon-lit Manhattan intersection. | Home + Chat (animated WebP, 3 scenes) |
 | <img src="previews/new-york-central-park.png" width="240" alt="New York Central Park preview" /> | **New York Central Park**<br />`Light` | Sunlit Morning Mist / Emerald Foliage &amp; Warm Limestone | Bow Bridge &amp; The Lake, The Mall / Literary Walk, and Bethesda Terrace &amp; Fountain. | Home + Chat (animated WebP, 3 scenes) |
 | <img src="previews/los-angeles-sunset.png" width="240" alt="Los Angeles Sunset preview" /> | **Los Angeles Sunset**<br />`Dark` | Twilight Plum Indigo / Sunset Tangerine &amp; Rose Pink | Griffith Observatory overlooking Downtown LA, Santa Monica Pier, and a palm-lined LA boulevard at sunset. | Home + Chat (animated WebP, 3 scenes) |
+| <img src="previews/kyoto-sakura-dark.png" width="240" alt="Kyoto Sakura Dark preview" /> | **Kyoto Sakura**<br />`Dark` | Cedar Temple Night / Paper Lantern Vermilion &amp; Sakura Blush | Philosopher's Path canal with cherry blossoms, traditional Gion machiya street with lanterns, and Yasaka Pagoda at spring twilight. | Home + Chat (animated WebP, 3 scenes) |
+| <img src="previews/kyoto-sakura-light.png" width="240" alt="Kyoto Sakura Light preview" /> | **Kyoto Sakura**<br />`Light` | Soft Washi Paper / Cherry Blossom Pink &amp; Moss Green | Philosopher's Path canal with cherry blossoms, traditional Gion machiya street with lanterns, and Yasaka Pagoda at spring twilight. | Home + Chat (animated WebP, 3 scenes) |
+| <img src="previews/mexico-city-reforma.png" width="240" alt="Mexico City Reforma preview" /> | **Mexico City Reforma**<br />`Light` | Warm Travertine / Jacaranda Purple &amp; Botanical Jade | Paseo de la Reforma blooming with jacarandas, Palacio de Bellas Artes, and Parque México in La Condesa. | Home + Chat (animated WebP, 3 scenes) |
 
 All presets are packaged inside a single Antigravity plugin (supporting up to 32 selectable themes in `themes/`), so installing or pulling this repository gives you every theme at once.
 
@@ -73,8 +76,8 @@ git -C ~/.gemini/config/plugins/antigravity-theme-pack pull
 
 - Every wallpaper is an animated WebP (`< 4 MiB`, up to `1600×900`) using smoothstep crossfade transitions across cohesive city scenes.
 - Home views render wallpapers at high opacity (`0.90–0.95`) through Antigravity's native vertical fade mask; Chat views use calibrated translucent opacity (`0.14–0.28`) so assistant prose, thinking blocks, and code fences remain effortless to read.
-- All 9 presets pass **WCAG AA** contrast checks across `background`, `card`, `primary`, `codeForeground`, `link`, status tokens, and `syntax.comment`, with `18/18` custom Prism syntax tokens per preset.
-- `Rio de Janeiro Beach` ships as a paired Dark + Light preset sharing a single `label`.
+- All 12 presets pass **WCAG AA** contrast checks across `background`, `card`, `primary`, `codeForeground`, `link`, status tokens, and `syntax.comment`, with `18/18` custom Prism syntax tokens per preset.
+- `Rio de Janeiro Beach` and `Kyoto Sakura` ship as paired Dark + Light presets sharing a single `label`.
 
 ## Validate locally
 

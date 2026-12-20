@@ -1,0 +1,57 @@
+{
+  "id": "mexico-city-reforma",
+  "label": "Mexico City Reforma",
+  "mode": "light",
+  "seeds": {
+    "background": "#faf7f5",
+    "foreground": "#1f1a29",
+    "primary": "#6b42b8",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#1b6e58",
+    "sidebar": "#f2edf5",
+    "card": "#ffffffec",
+    "homeGlow": "#8b5cf626",
+    "border": "#6b42b829",
+    "cardBorder": "#1b6e5829",
+    "link": "#5b35a6",
+    "success": "#16734d",
+    "warning": "#9e5e08",
+    "error": "#be123c",
+    "sidebarStrong": "#e9e1ee",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#6b42b859",
+    "cardBorderStrong": "#1b6e5859"
+  },
+  "syntax": {
+    "comment": "#665e75",
+    "punctuation": "#584f69",
+    "property": "#1b6e58",
+    "deleted": "#be123c",
+    "inserted": "#16734d",
+    "tag": "#9c3d5e",
+    "constant": "#9e5e08",
+    "number": "#9e5e08",
+    "string": "#16734d",
+    "attrName": "#6b42b8",
+    "builtin": "#1d5fa3",
+    "operator": "#584f69",
+    "variable": "#1f1a29",
+    "attrValue": "#16734d",
+    "keyword": "#6b42b8",
+    "function": "#1d5fa3",
+    "className": "#8f4b0c",
+    "regex": "#9c3d5e"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/mexico-city-reforma-scenes.webp",
+      "rendering": "auto",
+      "opacity": 0.9
+    },
+    "chat": {
+      "src": "assets/mexico-city-reforma-scenes.webp",
+      "rendering": "auto",
+      "opacity": 0.14
+    }
+  }
+}

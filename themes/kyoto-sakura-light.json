@@ -1,0 +1,57 @@
+{
+  "id": "kyoto-sakura-light",
+  "label": "Kyoto Sakura",
+  "mode": "light",
+  "seeds": {
+    "background": "#fcf8f6",
+    "foreground": "#291c22",
+    "primary": "#b83b65",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#b54224",
+    "sidebar": "#f5eeeb",
+    "card": "#ffffffec",
+    "homeGlow": "#f598b833",
+    "border": "#b83b6529",
+    "cardBorder": "#3b6e5229",
+    "link": "#9c2d54",
+    "success": "#246e48",
+    "warning": "#9e5e08",
+    "error": "#be123c",
+    "sidebarStrong": "#ede3df",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#b83b6559",
+    "cardBorderStrong": "#3b6e5259"
+  },
+  "syntax": {
+    "comment": "#75606a",
+    "punctuation": "#6b525d",
+    "property": "#246e58",
+    "deleted": "#be123c",
+    "inserted": "#246e48",
+    "tag": "#b54224",
+    "constant": "#9e5e08",
+    "number": "#9e5e08",
+    "string": "#246e48",
+    "attrName": "#863b8c",
+    "builtin": "#25638a",
+    "operator": "#6b525d",
+    "variable": "#291c22",
+    "attrValue": "#246e48",
+    "keyword": "#b83b65",
+    "function": "#25638a",
+    "className": "#8f4b0c",
+    "regex": "#9c2d54"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/kyoto-sakura-scenes.webp",
+      "rendering": "auto",
+      "opacity": 0.9
+    },
+    "chat": {
+      "src": "assets/kyoto-sakura-scenes.webp",
+      "rendering": "auto",
+      "opacity": 0.14
+    }
+  }
+}
